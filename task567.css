@@ -1,0 +1,76 @@
+html {
+    scrollbar-width: auto;
+    scrollbar-color: #a200ff #2bff00;
+}
+
+html::-webkit-scrollbar {
+    width: 30px;
+}
+
+html::-webkit-scrollbar-thumb {
+    background-color: #a200ff;
+    border-radius: 20px;
+    border: 3px solid #2bff00;
+}
+
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    max-width: 100%;
+    color: #fff;
+    background-color: plum;
+    z-index: 1000;
+    height: 100px;
+    animation-name: fade;
+    animation-duration: auto;
+    animation-timeline: scroll(root block);
+    animation-range: 100vh 100%;
+}
+
+main {
+    margin-top: 100px;
+    min-height: 500vh;
+    display: grid;
+    background-color: #f8f8f8;
+    grid-template-rows: repeat(3, 1fr);
+
+}
+
+@keyframes bright {
+    from {
+        opacity: 0;
+        color: #2bff00;
+    }
+
+    to {
+        opacity: 1;
+        color: #a200ff;
+    }
+}
+
+.section {
+    view-timeline-name: --section-timeline;
+    view-timeline-axis: y;
+}
+
+.section h2 {
+    animation: bright;
+    animation-timeline: --section-timeline;
+    animation-range: entry 0% cover 50%;
+}
+
+@keyframes fade {
+    0% {
+        opacity: 0;
+        position: fixed;
+    }
+
+    20%,
+    100% {
+        opacity: 1;
+        position: fixed;
+    }
+}

@@ -1,0 +1,21 @@
+.carousel {
+    overflow-x: scroll;
+    display: flex;
+}
+
+.carousel img {
+    width: 200px;
+    height: 200px;
+    animation: grow ease-in-out;
+    animation-timeline: view(inline 50% 30%);
+    margin: 20px;
+}
+
+@keyframes grow {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.2);
+    }
+}

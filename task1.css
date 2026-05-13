@@ -1,0 +1,34 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header,
+footer {
+    background-color: purple;
+    padding: 10px;
+}
+
+a {
+    margin-right: 10px;
+    color: plum;
+}
+
+.block1 {
+    height: 600px;
+    background-color: palevioletred;
+}
+
+.block2 {
+    height: 600px;
+    background-color: pink;
+}
+
+.block3 {
+    height: 600px;
+    background-color: lavender;
+}
